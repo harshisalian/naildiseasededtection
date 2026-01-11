@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[dev]
+  command = "npm run dev"
+  port = 5173
+  targetPort = 5173
+  
+# Local development environment variables
+[context.dev.environment]
+  TOMTOM_API_KEY = "z8MthFmGdZQ2A1l92fbjjGujxH4RU9yh"
